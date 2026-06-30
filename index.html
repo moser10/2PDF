@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" class="feature-page">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>2PDF</title>
+  <link rel="stylesheet" href="/js/langTabs.css">
+  <link rel="stylesheet" href="/js/featurePage.css">
+  <link rel="stylesheet" href="pdf.css">
+</head>
+<body class="feature-page">
+  <div class="feature-shell">
+    <div class="feature-top">
+      <span></span>
+      <div id="langSlot"></div>
+    </div>
+    <div class="feature-card pdf-card">
+      <div class="feature-card-head"><h1 id="pageTitle"></h1><p class="sub" id="pageSub"></p></div>
+      
+      <div class="pdf-quota" id="quotaBox"></div>
+      <div class="unlock-panel" id="starPanel" hidden>
+        <p class="unlock-title" id="starTitle"></p>
+        <p class="unlock-desc" id="starDesc"></p>
+        <a class="btn-primary btn-link" id="starBtn" href="/api/github/login">GitHub</a>
+      </div>
+      <label class="file-drop" id="fileDrop">
+        <input type="file" id="fileInput" accept=".txt,.md,.docx,.doc" hidden>
+        <span class="file-drop-icon">📄</span>
+        <span id="pickLabel"></span>
+        <span class="file-hint" id="pickHint"></span>
+      </label>
+      <p class="file-name" id="fileName" hidden></p>
+      <button type="button" class="btn-primary" id="convertBtn" disabled>PDF</button>
+      <p class="err" id="errBox" hidden></p>
+      <div class="rules" id="rulesBox"><h3 id="rulesTitle"></h3><ul id="rulesList"></ul></div>
+    </div></div>
+  <script type="module" src="pdf.js"></script>
+</body></html>

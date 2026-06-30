@@ -1,0 +1,12 @@
+{
+  "name": "2pdf",
+  "private": false,
+  "description": "Convert .docx / .txt / .md to PDF in the browser.",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:create": "wrangler d1 create 2PDF-db"
+  },
+  "license": "MIT"
+}
